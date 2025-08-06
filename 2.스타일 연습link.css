@@ -1,0 +1,8 @@
+@charset "utf-8"
+h1{color: red;font-size: 80;}
+h2{color: blue; font-size: 30;}
+.red{color:white;}
+.orange{color: blueviolet;}
+.pink{font-weight: bold;}
+.sharp{color: blue; font-size: x-large;}
+.green{color: green; font-size: 300%;}

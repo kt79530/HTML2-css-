@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>유튜브 영상 삽입하기</h1>
+    <iframe width="698" height="393" src="https://www.youtube.com/embed/D1PvIWdJ8xo" 
+    title="[MV] IU(아이유) _ Blueming(블루밍)" frameborder="0" allow="accelerometer; autoplay; 
+    clipboard-write; encrypted-media; gyroscope; picture-in-picture; 
+    web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen>
+    </iframe>
+     <!--https://kmsds.tistory.com/179 - 유튜브옵션 매개변수--> 
+    <h2>비디오 다운로드 받은 파일 삽입하기</h2>
+    <video src="images/video.mp4" autoplay controls loop muted></video>
+    <h3>오디오 다운로드 받은 파일 삽입하기</h3>
+    <audio src="images/audio1.mp3" autoplay controls loop></audio>
+    <h4>추가로 비디오 영상 삽입하기</h4>
+    <figure><!--시멘틱태그로 이미지나 영상에 넣는것-->
+        <figcaption>비디오 영상 다른방법</figcaption>
+        <video muted autoplay controls loop>
+            <source src="images/video.mp4" type="video/mp4">
+        </video>
+    </figure>
+</body>
+</html>
+<!--autoplay=1 // 자동플레이
+loop=1 //반복재생하기(playlist=같은동영상id) 
+showinfo=0 //상단 정보바 없애기
+controls=0 //하단 컨트롤바 없애기
+cc_load_policy=0 //자막해제 1이면 자막 자동 표시 
+iv_load_policy=3 //영상위에 뜨는 홍보영상 안보이게 하기
+vq=hd720 //720p 화질로 재생시키기
+rel=0 //영상종료후에 관련영상 안뜨게 하기
+autoplay=1 //자동시작
+fs=0 //풀스크린 버튼 없애기 ,전체화면으로 보기 버튼 숨기기
+start=60 //60초부터 시작하게 하기
+end=90 //90초에서 끝나게 하기 -->

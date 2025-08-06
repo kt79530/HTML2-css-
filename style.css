@@ -1,0 +1,5 @@
+@charset "utf-8";
+h2{
+    font-size: 20; color: yellow; font-weight: bold; font-style: italic; 
+    background-color: blueviolet;
+}

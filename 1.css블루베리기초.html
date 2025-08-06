@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>1.css기초 embed 방식</title>
+     
+    <style>
+        @import url(style.css);
+        h1 {color: blue;}
+        .redtext{color: red; font-size: 20px;ba}
+        .boldtext{font-weight: 500;}
+        .a{text-transform:capitalize}<!--uppercase=대문자, lowercase=소문자-->
+        {margin:0; padding:0;}
+        .redtext, .greenbox{background-color: blue;}
+    </style>
+</head>
+<body>
+    <H1>블루베리에 관한 연구</H1>
+    <h2>블루베리와 항산화 효능</h2>
+    <p>블루베리는 항산화제인 <span class="redtext boldtext">안토시아닌</span>과 <span class="redtext">폴리페놀</span>을 다량 포함하고 있다.</p>
+    <p>에사츄세츠 보스톤에 있는<span class="a">usad</span> 노화에 관한 인류 연구센터(the human nutrition research center on aging)의 자료에 의하면 블루베리는 과일 중에서 가장 항산화 작용이 뛰어난 과일이라고 한다.</p>
+    <h2>블루베리 노화</h2>
+    <p>USAD 인류 영양 연구센터 실험실에서 신경과학자들은 쥐들에게 블루베리를 먹임으로써 <span class="greenbox">노화에 의한 인지능력의 손실을 예방</span>해 준다는 사실을 발견했다.</p>
+</body>
+</html>
+<!--
+1.전체 선택, 범용 선택자  = * 
+class 선택자         = .
+id 선택자            = #
+명시적, type 선택자   = h1, body,p, h2,section, header
+2.이름은 두가지 유형으로 쓸수있다
+3.style적용하는 방법은 3가지
+embed형식
+link    - <link href="html파일명" rel="stylesheet">
+@import - <style> @import url(style.css); </style>
+-->
+
+

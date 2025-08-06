@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        #wrap{width: 100%; height: 500px; }
+        .box1{width: 20%; height: 500px; background: firebrick; float: left;}
+        .box2{width: 50%; height: 500px; background: rgb(111, 245, 98);float: left;}
+        .box3{width: 30%; height: 500px; background: rgb(147, 114, 236);float: left;}
+
+        @media all and (max-width:1980px){
+            .box1{width: 40%;}
+            .box2{width: 60%;}
+            .box3{width: 100%;}
+            
+        }
+        @media screen and (max-width:768px){
+            .box1{width: 100%;}
+            .box2{width: 100%;}
+            .box3{width: 100%;}
+        }
+            
+        
+    </style>
+</head>
+<body>
+    <div id="wrap">
+    <div class="box1"></div>
+    <div class="box2"></div>
+    <div class="box3"></div>
+</div>
+</body>
+</html>

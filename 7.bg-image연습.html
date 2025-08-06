@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body{background-color: pink;
+            background-image: url("images/m5.jpg");
+            background-repeat: no-repeat;
+            background-position: right 100px;
+            background-size: 200px; 
+            height: 3000px;
+            background-attachment: fixed;}
+            .box1,.box2,.box3,.box4,.box5 {
+                width: 80%; height: 500px; border: 2px solid black;
+                margin-bottom: 50px;}
+      .box1{background-image: url("images/sns1.jpg");
+      background-repeat: no-repeat;
+      background-position: right top;}         
+      .box2{background-image: url("images/sns1.jpg");
+      background-repeat: repeat-x;
+      background-position: 100px top;}        
+      .box3{background-image: url("images/sns1.jpg");
+      background-repeat: repeat-y;
+      background-position: top 100px;}
+      .box4{background : url("images/sns1.jpg")no-repeat center;}
+      .box5{background: yellow url("images/sns1.jpg") no-repeat center;}
+      .box6{
+      width: 90%; height: 500px; border:1px solid rebeccapurple;
+      /*background: url("images/bg2.jpg");
+      background-repeat: no-repeat,repeat;*/
+      background:url(images/bg2.jpg)no-repeat left bottom,
+                 url(images/paper.gif)repeat left top; background-size:200px;
+            } 
+p{width: 500px; height: 500px; border: 3px solid green;
+    background-image: url(images/m5.jpg); background-repeat: no-repeat;}
+.bg1{background-size: cover;}    
+.bg2{background-size: contain;} 
+.bg3{background-size: auto;}       
+.bg4{background-size: 100%, 100%;}
+.bg5{background-size: 400px, 300px;}
+.bg6{background-size: 70%, 50%;}
+    </style>
+</head>
+<body>
+    <div class="box1">기본배경 이미지</div>
+    <div class="box2">가로배경 이미지</div>
+    <div class="box3">세로배경 이미지</div>
+    <div class="box4">위치배경 이미지</div>
+    <div class="box5">배경색 이미지</div>
+    <div class="box6">이미지 두개</div>
+    <p class="bg1"></p>
+    <p class="bg2"></p>  
+    <p class="bg3"></p>
+    <p class="bg4"></p>
+    <p class="bg5"></p>
+    <p class="bg6"></p>
+</body>
+</html>

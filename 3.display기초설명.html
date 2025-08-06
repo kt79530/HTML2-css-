@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+<style>
+    span.txt1{background-color: green; width: 50px; height: 50px;}
+    p.txt2{background-color: green; width: 100px; height: 100px;}
+    span.txt3{background-color: palevioletred; width: 100px; height: 100px;
+              display: block; line-height: 100px; text-align: center;}
+    p.txt4{background-color: green; width: 100px; height: 100px;
+           display: inline-block;}   
+    a{text-decoration: none;}
+    li{list-style: none;}   
+    .list1{display: none;}/*display:none = 숨김 처리 코드*/
+</style>
+</head>
+<body>
+    <span class="txt1">span1</span>
+    <span class="txt1">span2</span>
+    <p class="txt2">p1</p>
+    <p class="txt2">p2</p>
+
+    <span class="txt3">span3</span>
+    <span class="txt3">span3</span>
+    <p class="txt4">p4</p>
+    <p class="txt4">p4</p>
+    <ul class="list1">
+        <li><a href="#">1111</a></li>
+        <li><a href="#">2222</a></li>
+        <li><a href="#">3333</a></li>
+    </ul>
+</body>
+</html>
+<!--
+display는 block,inline,inline-block,none
+block과 inline을 구별하는 방법은 공간, 크기 소유여부에 따라 구분
+block : <p> <ul>, <ol>, <table>, <h1>, <div>
+inline : <span>, em, strong 는 크기 없음
+-->

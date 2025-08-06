@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        #wrapper{height: 40px;
+        border: 2px solid;
+        margin: 0 auto;}
+       /*500px이하일때 백그라운드, 글자색상 변경*/
+       /* @media screen and (max-width:500px){
+            #wrapper{
+                background: blue; 
+                     color: palevioletred;
+            }
+        } 
+
+        @media all and (min-width:500px) and (max-width:800px){
+            #wrapper{
+                background: rgb(0, 0, 0); 
+                     color: rgb(255, 255, 255);
+            }
+        }*/
+
+        @media screen and (min-width:500px) and (orientation:landscape){
+            #wrapper{
+                background: rgb(180, 209, 253); 
+                     color: rgb(5, 5, 5);
+            }
+        }
+    </style>
+</head>
+<body>
+    <div id="wrapper">wrapper</div>
+</body>
+</html>
